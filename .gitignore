@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment
+venv/
+.env/
+.envrc
+
+# Data
+*.csv
+*.xlsx
+*.db
+*.log
+
+# Model Files
+*.joblib
+*.pkl
+
+# Streamlit
+.streamlit/
+
+# System
+.DS_Store
+Thumbs.db
